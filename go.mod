@@ -1,6 +1,6 @@
 module github.com/Chapsvision-dev/vault-raft-backup-restore
 
-go 1.26.0
+go 1.27.0
 
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.1
