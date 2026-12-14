@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.2](https://github.com/Chapsvision-dev/vault-raft-backup-restore/compare/v1.0.1...v1.0.2) (2026-12-14)
+
+### Bug Fixes
+
+* **deps:** bump golang.org/x/net to v0.65.0 ([a1145e1](https://github.com/Chapsvision-dev/vault-raft-backup-restore/commit/a1145e18171b32353e35c4d18f8c8e6749315b7a))
+* **release:** let chore(deps) commits trigger a patch release ([c2ea01b](https://github.com/Chapsvision-dev/vault-raft-backup-restore/commit/c2ea01bf81f72403da2caf87e8c0160409ca7760))
+
+### Dependencies
+
+* **deps:** Update Azure SDK ([4403ecc](https://github.com/Chapsvision-dev/vault-raft-backup-restore/commit/4403eccf9cf6519db76b4623b6c4c07a6e15d8d7))
+* **deps:** Update dependency golang to v1.27.5 ([e43a8a7](https://github.com/Chapsvision-dev/vault-raft-backup-restore/commit/e43a8a74e5983206baa50ce2818110b9c9da5afa))
+* **deps:** Update Docker images ([70c348b](https://github.com/Chapsvision-dev/vault-raft-backup-restore/commit/70c348bf7795dcfb40571b48de06b9a0cac230ec))
+* **deps:** Update GitHub Actions ([10a87ba](https://github.com/Chapsvision-dev/vault-raft-backup-restore/commit/10a87ba2c03562f8a0a79be5ca5b679a11427fc7))
+* **deps:** Update module github.com/rs/zerolog to v1.35.1 ([9a898e1](https://github.com/Chapsvision-dev/vault-raft-backup-restore/commit/9a898e1b9e8b9075ba13e9f8c003d22ec0fab1ec))
+
 ## [1.0.1](https://github.com/Chapsvision-dev/vault-raft-backup-restore/compare/v1.0.0...v1.0.1) (2025-12-23)
 
 ### Bug Fixes
