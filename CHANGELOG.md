@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.4](https://github.com/Chapsvision-dev/vault-raft-backup-restore/compare/v1.0.3...v1.0.4) (2026-12-14)
+
+### Dependencies
+
+* **deps:** update indirect Go modules ([c083d70](https://github.com/Chapsvision-dev/vault-raft-backup-restore/commit/c083d7016be829e0b78963b692f5d08650075656))
+
 ## [1.0.3](https://github.com/Chapsvision-dev/vault-raft-backup-restore/compare/v1.0.2...v1.0.3) (2026-12-14)
 
 ### Bug Fixes
