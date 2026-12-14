@@ -18,7 +18,6 @@
           { "type": "build", "release": false },
           { "type": "ci", "release": false },
           { "type": "chore", "scope": "deps", "release": "patch" },
-          { "type": "chore", "release": false },
           { "breaking": true, "release": "major" }
         ],
         "parserOpts": {
